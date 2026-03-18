@@ -1,10 +1,9 @@
 {
-  "name": "obsidian-hybrid-search",
+  "name": "@iflow-mcp/flowing-abyss-obsidian-hybrid-search",
   "version": "0.9.9",
   "type": "module",
   "bin": {
-    "obsidian-hybrid-search": "./dist/src/cli.js",
-    "obsidian-hybrid-search-mcp": "./dist/src/server.js"
+    "iflow-mcp_flowing-abyss-obsidian-hybrid-search": "./dist/src/server.js"
   },
   "scripts": {
     "prepare": "husky",
